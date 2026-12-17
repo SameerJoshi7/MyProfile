@@ -15,7 +15,7 @@ export default function Experience() {
           <div className="exp-card">
             <div className="exp-company-header">
               <h3 className="exp-company-title">GlobalLogic India Pvt. Ltd.</h3>
-              <div className="exp-period-total">Feb 2019 – Nov 2026</div>
+              <div className="exp-period-total">Dec 2018 – Nov 2026</div>
             </div>
 
             <div className="exp-role-group">
