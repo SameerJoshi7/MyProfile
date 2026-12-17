@@ -21,7 +21,7 @@ export default function Experience() {
             <div className="exp-role-group">
               <div className="exp-header">
                 <div className="exp-role">Associate Consultant</div>
-                <div className="exp-period">Jan 2024 – Oct 2026</div>
+                <div className="exp-period">Jan 2024 – Nov 2026</div>
               </div>
               <div className="exp-project">Invenco by Gilbarco Veeder-Root — Retail Fueling Systems</div>
               <ul className="exp-bullets">
