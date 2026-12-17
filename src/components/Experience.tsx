@@ -15,13 +15,13 @@ export default function Experience() {
           <div className="exp-card">
             <div className="exp-company-header">
               <h3 className="exp-company-title">GlobalLogic India Pvt. Ltd.</h3>
-              <div className="exp-period-total">Feb 2019 – Present</div>
+              <div className="exp-period-total">Feb 2019 – Nov 2026</div>
             </div>
 
             <div className="exp-role-group">
               <div className="exp-header">
                 <div className="exp-role">Associate Consultant</div>
-                <div className="exp-period">Jan 2024 – Present</div>
+                <div className="exp-period">Jan 2024 – Nov 2026</div>
               </div>
               <div className="exp-project">Invenco by Gilbarco Veeder-Root — Retail Fueling Systems</div>
               <ul className="exp-bullets">
