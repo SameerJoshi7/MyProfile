@@ -1570,7 +1570,7 @@ footer span {
   /* === PAGE SETUP === */
   @page {
     size: A4 portrait;
-    margin: 1.2cm 1.5cm;
+    margin: 1cm 1.3cm;
   }
 
   /* === ROOT COLOR OVERRIDES === */
@@ -1654,27 +1654,27 @@ footer span {
   .print-header {
     display: block !important;
     text-align: center !important;
-    margin-bottom: 0.6rem !important;
-    padding-bottom: 0.6rem !important;
+    margin-bottom: 0.45rem !important;
+    padding-bottom: 0.45rem !important;
     border-bottom: 2.5px solid #4338ca !important;
   }
 
   .print-name {
     font-family: 'Outfit', sans-serif !important;
-    font-size: 26pt !important;
+    font-size: 24pt !important;
     font-weight: 800 !important;
     color: #0f172a !important;
     line-height: 1.1 !important;
-    margin: 0 0 0.2rem 0 !important;
+    margin: 0 0 0.15rem 0 !important;
     letter-spacing: -0.02em !important;
   }
 
   .print-title {
     font-family: 'Inter', sans-serif !important;
-    font-size: 10pt !important;
+    font-size: 9.5pt !important;
     font-weight: 500 !important;
     color: #4338ca !important;
-    margin: 0 0 0.5rem 0 !important;
+    margin: 0 0 0.35rem 0 !important;
     letter-spacing: 0.02em !important;
   }
 
@@ -1710,21 +1710,23 @@ footer span {
      ============================================= */
   section {
     padding: 0 !important;
-    margin: 0 0 0.9rem 0 !important;
+    margin: 0 0 0.65rem 0 !important;
     max-width: 100% !important;
   }
 
   .section-title {
     font-family: 'Outfit', sans-serif !important;
-    font-size: 12pt !important;
+    font-size: 11.5pt !important;
     font-weight: 700 !important;
     color: #4338ca !important;
     border-bottom: 1.5px solid #4338ca !important;
-    padding-bottom: 0.2rem !important;
-    margin-bottom: 0.5rem !important;
+    padding-bottom: 0.15rem !important;
+    margin-bottom: 0.4rem !important;
     margin-top: 0 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.08em !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
   }
 
   .section-title span {
@@ -1753,9 +1755,9 @@ footer span {
   }
 
   .about-text {
-    font-size: 9pt !important;
+    font-size: 8.75pt !important;
     color: #334155 !important;
-    line-height: 1.55 !important;
+    line-height: 1.45 !important;
     font-weight: 400 !important;
   }
 
@@ -1841,8 +1843,8 @@ footer span {
   .timeline-item {
     padding-left: 0 !important;
     margin-bottom: 0 !important;
-    page-break-inside: avoid !important;
-    break-inside: avoid !important;
+    page-break-inside: auto !important;
+    break-inside: auto !important;
   }
 
   .timeline-item:last-child {
@@ -1869,15 +1871,17 @@ footer span {
     display: flex !important;
     justify-content: space-between !important;
     align-items: baseline !important;
-    margin-bottom: 0.6rem !important;
-    padding-bottom: 0.3rem !important;
+    margin-bottom: 0.4rem !important;
+    padding-bottom: 0.2rem !important;
     border-bottom: 1px solid #e2e8f0 !important;
     gap: 0.5rem !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
   }
 
   .exp-company-title {
     font-family: 'Outfit', sans-serif !important;
-    font-size: 12pt !important;
+    font-size: 11.5pt !important;
     font-weight: 700 !important;
     color: #0f172a !important;
     margin: 0 !important;
@@ -1892,7 +1896,7 @@ footer span {
 
   /* Role Groups */
   .exp-role-group {
-    margin-bottom: 0.6rem !important;
+    margin-bottom: 0.45rem !important;
     page-break-inside: avoid !important;
     break-inside: avoid !important;
   }
@@ -1954,12 +1958,12 @@ footer span {
   }
 
   .exp-bullets li {
-    font-size: 8.5pt !important;
+    font-size: 8.3pt !important;
     color: #334155 !important;
-    padding: 0.08rem 0 !important;
+    padding: 0.05rem 0 !important;
     padding-left: 0.9rem !important;
     position: relative !important;
-    line-height: 1.4 !important;
+    line-height: 1.35 !important;
   }
 
   .exp-bullets li::before {
